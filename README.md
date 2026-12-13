@@ -2,7 +2,9 @@
 
 A low-cost, 6WD robotic platform featuring **decoupled Bluetooth teleoperation** and **real-time edge-to-host YOLOv8 weed detection**, validated quantitatively using the **Excess Green Index (ExG)**.
 
-![Rover Hardware and Detection](docs/rover_hero.png)
+
+<img width="3968" height="2976" alt="IMG_20260331_200227_717" src="https://github.com/user-attachments/assets/908f5788-2e6c-4a3e-94fa-ab6632f7834d" />
+
 
 ## System Architecture
 
