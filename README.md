@@ -25,10 +25,14 @@ To eliminate onboard GPU costs and isolate drive latency from vision inference, 
 * `dataset/` — Sample field validation images and dataset split documentation.
 * `docs/Project_Report.pdf` — Full technical report and experimental methodology.
 
-## Quickstart
+## Quickstart & Launch Commands
+
+### 1. First-Time Environment Setup
+Clone the repository, create a Python virtual environment, and install the required dependencies:
 
 ```bash
-git clone [https://github.com/keera21/weed-detection-rover.git](https://github.com/keera21/6wd-weed-detection-rover.git)
+git clone [https://github.com/keera21/6wd-weed-detection-rover.git](https://github.com/keera21/6wd-weed-detection-rover.git)
 cd 6wd-weed-detection-rover
+python3 -m venv rover_env
+source rover_env/bin/activate
 pip install -r requirements.txt
-python vision/detect_weeds.py --source [http://192.168.](http://192.168.)x.x:8080/video
